@@ -8,8 +8,6 @@ Joined a Windows 11 client VM to the jot.com domain, then verified the join succ
 - Confirmed the full computer name updated to `peter.jot.com` after the join and restart
 - Queried the resulting domain user account from the server with `net user peterparker /domain` to confirm the account was valid and correctly scoped
 
-**Why it matters:**
-Domain-joining a machine is one of the most frequent onboarding/setup tasks a help desk tech performs — every new employee laptop/desktop gets joined before handoff. Verifying each step (DNS resolution → join → restart → confirmed identity) instead of just trusting the join succeeded is exactly the kind of check a good tech does before closing the ticket.
 
 ![Ping to jot.com succeeding before domain join](../screenshots/07-ping-domain-success.png)
 
