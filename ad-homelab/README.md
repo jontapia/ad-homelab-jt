@@ -23,7 +23,3 @@ Built a Windows Server 2022 domain controller from scratch in VirtualBox — con
 - **Domain Controller:** Windows Server 2022 Standard (NY-DC-01, jot.com)
 - **Client:** Windows 11 Pro
 - **RMM/Patch Management:** Action1
-
-## Why this project
-
-Built as a hands-on complement to CompTIA A+ certification, targeting entry-level help desk roles at MSPs. Each doc pairs a real screenshot with the reasoning behind the config — the goal was to understand *why* each piece matters in a live business environment, not just complete a checklist.
