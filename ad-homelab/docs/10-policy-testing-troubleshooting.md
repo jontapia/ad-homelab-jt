@@ -7,9 +7,6 @@ Rather than just configuring GPOs and permissions and assuming they worked, I te
 - **Logon hours test:** Configured logon hour restrictions on a user account, then confirmed a login attempt outside the allowed window was blocked with a time-restriction error.
 - **Account lockout test:** Triggered the account lockout policy (configured in doc 04) with repeated invalid login attempts, and confirmed the account was correctly locked out with "The referenced account is currently locked out and may not be logged on to."
 
-**Why it matters:**
-This is the difference between configuring a setting and understanding what it actually does when a real user hits it. These three error states — disabled, logon-hours-restricted, and locked-out — are near-identical to what a help desk tech has to triage and tell apart on a live ticket, often based only on the error message the user reports over the phone. Being able to say "I've seen this exact error and I know what causes it and how to fix it" is a stronger interview answer than describing the setting in the abstract.
-
 ![Disabled account blocked at login](../screenshots/10-disabled-account-login-blocked.png)
 
 ![Account disabled confirmation in Active Directory](../screenshots/10-account-disabled-in-adds.png)
