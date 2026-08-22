@@ -8,8 +8,6 @@ Created a security group in AD and assigned users to it, then used that group â€
 - Confirmed group membership under the group's Members tab
 - Used this group later when configuring share permissions, instead of assigning access to individual users
 
-**Why it matters:**
-Best practice in any real environment is permissions-via-group, never permissions-via-individual-user â€” it's what makes onboarding, offboarding, and audits manageable at scale. This concept comes up constantly in help desk troubleshooting: "user can't access the shared drive" is almost always a group membership issue, not a broken permission.
 
 ![Adding a user to a security group via context menu](../screenshots/05-add-user-to-group-menu.png)
 
