@@ -22,4 +22,4 @@ Built a Windows Server 2022 domain controller from scratch in VirtualBox — con
 - **Host:** VirtualBox
 - **Domain Controller:** Windows Server 2022 Standard (NY-DC-01, jot.com)
 - **Client:** Windows 11 Pro
-- **RMM/Patch Management:** Action1
+- **Patch Management:** Action1
